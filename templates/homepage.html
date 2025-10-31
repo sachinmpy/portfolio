@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachin Mathuria</title>
+    <script src="https://kit.fontawesome.com/722a5a43c1.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="shortcut icon" href="https://i.postimg.cc/jSSfLbk0/coffee-cup.png" type="image/x-icon">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+        * {
+            padding: 0px;
+            margin: 0px;
+            color: white;
+            font-family: "JetBrains Mono";
+            font-size: small;
+            /* maple-mono-latin-500-normal */
+
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        #main-content {
+            min-width: 50%;
+            max-width: 50%;
+            min-height: 100vh;
+            margin-left: 10%;
+            padding: 30px;
+            background-color: #000000;
+        }
+
+        #ascii-art {
+            margin-left: 1%;
+            min-width: 50%;
+        }
+
+        .hr {
+            border: 1px dashed white;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        pre {
+            line-height: 1.1;
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            transition: 1s;
+            color: #bcd175;
+            background-image: linear-gradient(135deg, #bcd175, #0ad2da 25%, #cf13ec 50%, #5b2789 75%, #429e7b 100%);
+
+        }
+
+        pre:hover {
+            /* font-family: 'Courier New', Courier, monospace; */
+            color: #a89644;
+            background-image: linear-gradient(45deg, #a89644, #67ede6 50%, #de1024 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        #project {
+            color: #03a3d9;
+            background-image: linear-gradient(45deg, #03a3d9, #c6b6f1 50%, #8fdf21 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        #project:hover {
+            color: #a89644;
+            background-image: linear-gradient(45deg, #a89644, #67ede6 50%, #de1024 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+        }
+
+        #f {
+
+            /* transition: 200ms; */
+            /* transition-delay: 200ms; */
+            border: 2px dashed white;
+            /* transition: .1s ease-in-out; */
+            box-shadow: 8px 8px 0 0 rgb(255, 255, 255);
+        }
+
+        #f:hover {
+            left: 10px;
+            top: 10px;
+            border-radius: 0px;
+
+            /* background-color: #000000; */
+            /* opacity: 1; */
+            box-shadow: none;
+            /* border: 1px solid white; */
+        }
+
+        #shadow {
+            background: repeating-linear-gradien t(-45deg, #ffffff, #ffffff 5px, #000000 5px, #000000 25px);
+        }
+
+
+        /* .dropbtn {} */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #000000;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: rgb(255, 255, 255);
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            border: 1px dashed white;
+        }
+
+        .dropdown-content a:hover {
+            text-decoration: underline;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: #000000;
+        }
+
+        .support {
+            background-color: #cf13ec;
+            right: 90px;
+            z-index: 1;
+        }
+
+        .box {
+            --borderradius: 0px;
+            --bgsize: 0.7rem;
+            /* padding: 5px; */
+            border: 1px dashed white;
+            position: relative;
+            background: white;
+            border-radius: var(--borderradius, 14px);
+            transform: translateY(-2px);
+            z-index: 2;
+
+            &::before,
+            &::after {
+
+                border-radius: var(--borderradius, 14px);
+                background-image: linear-gradient(45deg,
+                        #fff 33.33%,
+                        rgba(0, 0, 0, 0.95) 33.33%,
+                        rgba(0, 0, 0, 0.95) 50%,
+                        #fff 50%,
+                        #fff 83.33%,
+                        rgba(0, 0, 0, 0.95) 83.33%,
+                        rgba(0, 0, 0, 0.95) 100%);
+                content: "";
+                display: block;
+                position: absolute;
+                z-index: -2;
+                top: .75rem;
+                left: 0.75rem;
+                width: 100%;
+                height: 100%;
+                background-size: var(--bgsize, 0.28rem) var(--bgsize, 0.28rem);
+            }
+
+            &::before {
+                top: 0rem;
+                left: 0rem;
+                background: white;
+                z-index: -1;
+            }
+        }
+
+
+        @media (max-width: 1000px) {
+            .box{
+                display: none;
+            }
+            .art{
+                display: none;
+            }
+
+            #main-content{
+                min-width: 90%;
+                max-width: 90%;
+                margin-left: auto;
+                margin-right: auto;
+                /* align-self: center; */
+                /* justify-content: center; */
+            }
+
+            pre{
+                line-height: 0.5rem;
+                font-size: 0.6rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="d-flex flex-row">
+
+        <section id="main-content" class="border-start border-end border-white border-1">
+            <nav class="d-flex flex-row">
+
+                <ul class="nav flex-grow-1">
+                    <li class="nav-item">
+                        <p class="p-2">₍^. .^₎⟆</p>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects-link" style="color:white">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- <a class="nav-link" href="#" style="color:white">Contact</a> -->
+                        <div class="dropdown">
+                            <button class="dropbtn nav-link" style="color:white">Contact</button>
+                            <div class="dropdown-content">
+                                <a href="mailto:smathuria18@gmail.com"><i class="fa-solid fa-envelope"></i>&ThinSpace;Email</a>
+                                <a href="https://github.com/sachinmpy"><i class="fa-brands fa-github"></i>&ThinSpace;Github</a>
+                                <a href="https://linkedin.com/in/sachinmpy"><i class="fa-brands fa-linkedin"></i>&ThinSpace;LinkedIn</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="https://docs.google.com/document/d/157UmFZU3EVJk7fltIdiMSJeZ8KONjDeYY6vnyAOzrNU/edit?usp=sharing"
+                            style="color:white">Resume</a>
+                    </li>
+                </ul>
+
+                <ul class="nav justify-content-end">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/sachinmpy" style="color:white"><i class="fa-brands fa-github fa-xl"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://linkedin.com/in/sachinmpy" style="color:white"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="hr"></div>
+
+
+            <p style="margin-top: 50px;">
+                Hi!, I'm
+            <pre>
+███████╗ █████╗  ██████╗██╗  ██╗██╗███╗   ██╗                   
+██╔════╝██╔══██╗██╔════╝██║  ██║██║████╗  ██║                   
+███████╗███████║██║     ███████║██║██╔██╗ ██║                   
+╚════██║██╔══██║██║     ██╔══██║██║██║╚██╗██║                   
+███████║██║  ██║╚██████╗██║  ██║██║██║ ╚████║                   
+╚══════╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝                   
+                                                                
+███╗   ███╗ █████╗ ████████╗██╗  ██╗██╗   ██╗██████╗ ██╗ █████╗ 
+████╗ ████║██╔══██╗╚══██╔══╝██║  ██║██║   ██║██╔══██╗██║██╔══██╗
+██╔████╔██║███████║   ██║   ███████║██║   ██║██████╔╝██║███████║
+██║╚██╔╝██║██╔══██║   ██║   ██╔══██║██║   ██║██╔══██╗██║██╔══██║
+██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║╚██████╔╝██║  ██║██║██║  ██║
+╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
+                </pre>
+            </p>
+
+            <div class="hr" style="margin-top: 30px;"></div>
+
+            <p style="margin-top: 20px;">
+                Hi! I’m M. Sachin, a passionate computer and data scientist fueled by curiosity and a love for building systems that make a difference—and sometimes, 
+                just for fun! I am a natural resident in the worlds of data science, machine learning, and software development.
+                I possess strong skills in Python, Go, and Linux.  I’m a quick learner and a problem solver who’s always ready to explore new technologies, 
+                understand how things work, and push my limits. 
+                I always challenge myself to learn new technologies and find interesting things. Other than that, I also love chess, music, and games.
+                Check out my projects on GitHub to learn more about my technical skills..
+            </p>
+
+
+            <div class="hr" style="margin-top: 60px;"></div>
+            <p>
+            <pre id="project">
+██████╗ ██████╗  ██████╗      ██╗███████╗ ██████╗████████╗███████╗
+██╔══██╗██╔══██╗██╔═══██╗     ██║██╔════╝██╔════╝╚══██╔══╝██╔════╝
+██████╔╝██████╔╝██║   ██║     ██║█████╗  ██║        ██║   ███████╗
+██╔═══╝ ██╔══██╗██║   ██║██   ██║██╔══╝  ██║        ██║   ╚════██║
+██║     ██║  ██║╚██████╔╝╚█████╔╝███████╗╚██████╗   ██║   ███████║
+╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚════╝ ╚══════╝ ╚═════╝   ╚═╝   ╚══════╝
+                                                                  
+            </pre>
+            </p>
+
+
+            <div class="row row-cols-1 row-cols-md-2 g-4" id="projects-link">
+                <div class="col">
+                    <div class="card mb-3 rounded-0" style="color: white; background-color: black;" id="f">
+                        <div class="row g-0">
+                            <div class="card-body">
+                                <h5 class="card-title">GraphNet</h5>
+                                <p class="card-text">A novel Information Retrival project designed for connecting and organizing corpus in Network Order</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card mb-3 rounded-0" style="color: white; background-color: black;" id="f">
+                        <div class="row g-0">
+                            <div class="card-body">
+                                <h5 class="card-title">AutoModeling</h5>
+                                <p class="card-text">Online platform that removes tedious work of creating simple models. Just click and build!!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card mb-3 rounded-0" style="color: white; background-color: black;" id="f">
+                        <div class="row g-0">
+                            <div class="card-body">
+                                <h5 class="card-title">Traffic Vision</h5>
+                                <p class="card-text">Automated traffic violation detection using OpenCV that automates task for officers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card mb-3 rounded-0" style="color: white; background-color: black;" id="f">
+                        <div class="row g-0">
+                            <div class="card-body">
+                                <h5 class="card-title">Canary</h5>
+                                <p class="card-text">Platform that connects students with what happening in university and also help them learn from each other.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <footer>
+                <div class="hr" style="margin-top: 30px;"></div>
+                <ul class="nav flex-grow-1">
+                    <li class="nav-item">
+                        <p class="p-2">ᓚ₍⑅^..^₎♡</p>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mailto:smathuria18@gmail.com" style="color:white">@mail</a>
+                    </li>
+                    <span class="nav-link">/</span>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/sachinmpy" style="color:white">Github</a>
+                    </li>
+                    <span class="nav-link">/</span>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://linkedin.com/in/sachinmpy" style="color:white">LinkedIn</a>
+                    </li>
+                    <span class="nav-link">/</span>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color:white">Treasure</a>
+                    </li>
+                </ul>
+
+                <p>
+                    CC BY-NC-SA 4.0 &copy; Sachin Mathuria - 2025
+                </p>
+            </footer>
+
+
+
+        </section>
+
+        <section style="padding: 60px;" class="art">
+            <div class="box">
+                <img src="https://i.postimg.cc/3J7JxFbh/RRBZ210000.png" alt="" class="img-fluid">
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>
